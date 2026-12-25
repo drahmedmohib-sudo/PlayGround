@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10131c">
+  <title>ورود الممالك | مبارزة تكتيكية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="العودة إلى الرئيسية"><span class="brand-mark">✦</span><span><b>وُرودُ المَمالِك</b><small>مبارزات على رقعة الملوك</small></span></a>
+      <div class="top-meta"><span class="season"><i></i> الحملة الوردية · الفصل الأول</span><button class="icon-btn" id="soundBtn" title="الصوت" aria-label="تبديل الصوت">♫</button><button class="avatar" id="profileBtn" aria-label="الملف الشخصي">ف</button></div>
+    </header>
+
+    <main>
+      <section id="homeView" class="view home-view">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> ملحمة استراتيجية أصلية</div>
+          <h1>حين تتقاطع <em>الورود</em><br>تتكلّم السيوف.</h1>
+          <p>قد جيشك عبر رقعة متحوّلة، واختر موضع كل فارس بحكمة. النصر لمن يصل إلى قائد الخصم أولاً.</p>
+          <div class="hero-actions"><button class="primary-btn" data-mode="story">ابدأ الحملة <span>←</span></button><button class="ghost-btn" id="continueBtn">متابعة المبارزة <span>↗</span></button></div>
+          <div class="hero-stats"><div><b>٧ × ٧</b><small>رقعة تكتيكية</small></div><i></i><div><b>٣ فصائل</b><small>مصير المملكة بيدك</small></div><i></i><div><b>١٢</b><small>بطاقة في مجموعتك</small></div></div>
+        </div>
+        <div class="hero-art" aria-label="تصميم فني تجريدي لمعركة بين الورود"><div class="halo"></div><div class="sun-disc"></div><div class="rose rose-red">✿</div><div class="rose rose-blue">✿</div><div class="blade blade-one"></div><div class="blade blade-two"></div><div class="art-caption"><span>١٤٨٥ م</span><b>حرب الورود</b><small>قدرٌ يُكتب على الرقعة</small></div><span class="art-spark spark-a">✧</span><span class="art-spark spark-b">✦</span></div>
+        <div class="mode-grid">
+          <button class="mode-card story-card" data-mode="story"><span class="mode-icon">♜</span><span class="mode-text"><b>قصة المملكة</b><small>اختر بيت لانكستر أو يورك، واكتب فصلك في الحرب.</small></span><span class="mode-arrow">←</span></button>
+          <button class="mode-card" data-mode="free"><span class="mode-icon blue-icon">⚔</span><span class="mode-text"><b>مبارزة حرة</b><small>واجه خصماً واختر تشكيلتك المفضلة.</small></span><span class="mode-arrow">←</span></button>
+          <button class="mode-card" data-mode="practice"><span class="mode-icon gold-icon">✧</span><span class="mode-text"><b>ساحة التدريب</b><small>تعلّم الحركة والاستدعاء ومناورة القادة.</small></span><span class="mode-arrow">←</span></button>
+          <button class="mode-card" data-mode="deck"><span class="mode-icon green-icon">▤</span><span class="mode-text"><b>مكتبة البطاقات</b><small>رتّب مجموعتك وابنِ كتيبةً متوازنة.</small></span><span class="mode-arrow">←</span></button>
+        </div>
+        <footer class="home-footer"><span>مستوحاة من ألعاب المبارزة التكتيكية الكلاسيكية</span><span>عالم وشخصيات وبطاقات أصلية · ٢٠٢٦</span></footer>
+      </section>
+
+      <section id="duelView" class="view duel-view hidden">
+        <div class="duel-topline"><button class="back-btn" id="backHome">← <span>القائمة الرئيسية</span></button><div class="duel-title"><span id="duelModeLabel">مبارزة حرة</span><h2 id="duelTitle">ميدان الورود</h2></div><button class="small-btn" id="rulesBtn">قواعد المبارزة <span>ⓘ</span></button></div>
+        <div class="match-layout">
+          <aside class="player-panel enemy-panel"><div class="panel-kicker">بيت يورك <span>خصمك</span></div><div class="portrait enemy-portrait">♛</div><h3 id="enemyName">السير ألدريك</h3><div class="rank-line">حارس الممر الشمالي <span>مستوى ٠٤</span></div><div class="life-label"><span>قوة القائد</span><b id="enemyHpText">٢٠ / ٢٠</b></div><div class="life-track"><i id="enemyHpBar"></i></div><div class="leader-card"><span>القائد</span><b>فارس الظلال</b><small>مدى القيادة ٢ خانات</small></div><div class="enemy-intent"><span class="pulse-dot"></span><span id="enemyStatus">ينتظر حركتك</span></div></aside>
+          <section class="board-column"><div class="board-banner"><span>✦</span><b>ميدان التاج المكسور</b><small>الدور <strong id="turnCount">١</strong></small></div><div class="board-frame"><div class="board-coords top-coords"><span>١</span><span>٢</span><span>٣</span><span>٤</span><span>٥</span><span>٦</span><span>٧</span></div><div id="board" class="board" role="grid" aria-label="رقعة المبارزة ٧ في ٧"></div><div class="board-coords side-coords"><span>أ</span><span>ب</span><span>ج</span><span>د</span><span>هـ</span><span>و</span><span>ز</span></div></div><div class="board-legend"><span><i class="legend-green"></i> غابة</span><span><i class="legend-stone"></i> مرتفعات</span><span><i class="legend-water"></i> ماء</span><span><i class="legend-waste"></i> أرض قاحلة</span></div><div id="toast" class="toast" aria-live="polite"></div></section>
+          <aside class="player-panel own-panel"><div class="panel-kicker">بيت لانكستر <span>أنت</span></div><div class="portrait own-portrait">♜</div><h3>قائد الفجر</h3><div class="rank-line">حامي الوردة الحمراء <span>مستوى ٠٣</span></div><div class="life-label"><span>قوة القائد</span><b id="playerHpText">٢٠ / ٢٠</b></div><div class="life-track red-track"><i id="playerHpBar"></i></div><div class="leader-card red-leader"><span>القائد</span><b>فارس الفجر</b><small>مدى القيادة ٢ خانات</small></div><div class="turn-actions"><div class="turn-action"><span id="summonMark">1</span><span>استدعاء</span><i id="summonState">متاح</i></div><div class="turn-action"><span id="moveMark">2</span><span>تحريك</span><i id="moveState">متاح</i></div><div class="turn-action"><span id="attackMark">3</span><span>هجوم</span><i id="attackState">متاح</i></div></div><button class="end-turn-btn" id="endTurn">إنهاء الدور <span>←</span></button></aside>
+        </div>
+        <section class="hand-section"><div class="hand-head"><div><span class="hand-eyebrow">تشكيلتك</span><h3>بطاقات في اليد <small id="handCount">٤</small></h3></div><div class="hand-hint" id="actionHint">اختر بطاقة ثم انقر خانةً في صفك للاستدعاء</div><button class="deck-mini" id="deckInfo">◎ <span>المجموعة</span> <b>١٢</b></button></div><div id="hand" class="hand-cards"></div></section>
+        <div class="battle-log"><span class="log-icon">☷</span><div><b>سجل الميدان</b><span id="battleLogText">بدأت المبارزة. قائدك يتحرك أولاً.</span></div><button id="clearLog" aria-label="مسح السجل">⌄</button></div>
+      </section>
+
+      <section id="deckView" class="view deck-view hidden">
+        <div class="duel-topline"><button class="back-btn" id="deckBack">← <span>القائمة الرئيسية</span></button><div class="duel-title"><span>إدارة التشكيلة</span><h2>مكتبة البطاقات</h2></div><button class="small-btn" id="saveDeck">حفظ التشكيلة <span>✓</span></button></div>
+        <div class="deck-intro"><div><div class="eyebrow"><span></span> مجموعة الفجر</div><h1>ابنِ جيشاً <em>متوازناً</em></h1><p>اختر البطاقات التي تناسب أسلوبك. تحتاج التشكيلة إلى ١٢ بطاقة بالضبط.</p></div><div class="deck-counter"><b id="deckCount">١٢</b><span>/ ١٢ بطاقة</span><div class="counter-track"><i id="deckProgress"></i></div></div></div>
+        <div class="deck-tools"><div class="filter-tabs"><button class="active" data-filter="all">الكل</button><button data-filter="monster">وحوش</button><button data-filter="spell">تعويذات</button><button data-filter="trap">فخاخ</button></div><span>بطاقات أصلية مصممة لهذا العالم</span></div>
+        <div id="collection" class="collection-grid"></div>
+      </section>
+
+      <section id="modal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-backdrop"></div><div class="modal-card"><button class="modal-close" aria-label="إغلاق">×</button><div id="modalBody"></div></div></section>
+    </main>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
